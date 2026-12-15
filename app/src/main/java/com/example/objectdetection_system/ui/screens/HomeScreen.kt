@@ -9,6 +9,8 @@ import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -19,16 +21,16 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
+import com.example.objectdetection_system.Utility.AnalyticsViewModel
 
 @Composable
-fun HomeScreen(navController: NavController) {
+fun HomeScreen(navController: NavController , analyticsViewModel: AnalyticsViewModel) {
     val accentBlue = Color(0xFF007BFF)
     val darkBg = Color(0xFF020408)
     val surfaceColor = Color(0xFF0D121A)
 
     Scaffold(
-        containerColor = darkBg,
-        bottomBar = { FloatingProNav(navController, "home") }
+        containerColor = darkBg
     ) { padding ->
         Column(
             modifier = Modifier
@@ -125,9 +127,11 @@ fun HomeScreen(navController: NavController) {
 
             Spacer(Modifier.height(16.dp))
 
+            val averageLatencyMs by analyticsViewModel.averageLatency.collectAsState()
+
             Row(Modifier.fillMaxWidth().padding(horizontal = 24.dp), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                 DetailCard("Model", "YOLOv8-N", Icons.Rounded.Memory, Modifier.weight(1f))
-                DetailCard("Latency", "12.4ms", Icons.Rounded.Speed, Modifier.weight(1f))
+                DetailCard("Latency", "$averageLatencyMs ms", Icons.Rounded.Speed, Modifier.weight(1f))
             }
 
             Spacer(Modifier.height(16.dp))
@@ -161,30 +165,6 @@ fun DetailCard(label: String, value: String, icon: ImageVector, modifier: Modifi
     }
 }
 
-@Composable
-fun FloatingProNav(navController: NavController, currentRoute: String) {
-    Surface(
-        modifier = Modifier.padding(24.dp).height(68.dp).fillMaxWidth(),
-        color = Color(0xFF161B22).copy(0.95f),
-        shape = CircleShape,
-        border = BorderStroke(1.dp, Color.White.copy(0.1f))
-    ) {
-        Row(Modifier.fillMaxSize(), Arrangement.SpaceEvenly, Alignment.CenterVertically) {
-            NavIconDetailed(Icons.Rounded.Home, "Home", currentRoute == "home") {
-                if (currentRoute != "home") navController.navigate("home") { popUpTo("home") { inclusive = true } }
-            }
-            NavIconDetailed(Icons.Rounded.BarChart, "Stats", currentRoute == "stats") {
-                if (currentRoute != "stats") navController.navigate("stats")
-            }
-            NavIconDetailed(Icons.Rounded.History, "Logs", currentRoute == "logs") {
-                if (currentRoute != "logs") navController.navigate("logs")
-            }
-            NavIconDetailed(Icons.Rounded.Settings, "Set", currentRoute == "settings") {
-                if (currentRoute != "settings") navController.navigate("settings")
-            }
-        }
-    }
-}
 
 @Composable
 fun NavIconDetailed(icon: ImageVector, label: String, active: Boolean, onClick: () -> Unit) {

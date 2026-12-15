@@ -17,11 +17,18 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
+import com.example.objectdetection_system.ViewModel.AppSettingsViewModel
 
 @Composable
-fun SettingsScreen(navController: NavController) {
+fun SettingsScreen(navController: NavController, sharedSettingsViewModel: AppSettingsViewModel) {
     val accentBlue = Color(0xFF007BFF)
+    // viewmodel linked states
+    val isOnlineMode by sharedSettingsViewModel.isOnlineMode.collectAsState()
+    val isHighPrecision by sharedSettingsViewModel.isHighPrecision.collectAsState()
+    val isHapticEnabled by sharedSettingsViewModel.isHapticEnabled.collectAsState()
+    val isBatteryOptEnabled by sharedSettingsViewModel.isBatteryOptEnabled.collectAsState()
 
     Column(modifier = Modifier.fillMaxSize().background(Color(0xFF020408)).statusBarsPadding()) {
         Text(
@@ -36,21 +43,26 @@ fun SettingsScreen(navController: NavController) {
         Column(Modifier.padding(horizontal = 24.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
             Text("NEURAL ENGINE", color = Color.Gray, fontSize = 11.sp, fontWeight = FontWeight.Bold)
 
-            SettingToggle("High Precision Mode", "Prioritize accuracy over speed", Icons.Rounded.Bolt, true, accentBlue)
-            SettingToggle("Offline Processing", "No data leaves the device", Icons.Rounded.CloudOff, true, accentBlue)
+            SettingToggle("High Precision Mode", "Prioritize accuracy over speed", Icons.Rounded.Bolt,  accentBlue , isChecked = isHighPrecision,
+                onToggle = { isChecked -> sharedSettingsViewModel.setHighPrecision(isChecked) })
+            SettingToggle("Offline Processing", "No data leaves the device", Icons.Rounded.CloudOff,  accentBlue , isChecked = !isOnlineMode,
+                onToggle = { isOffline -> sharedSettingsViewModel.setOnlineMode(!isOffline) })
 
             Spacer(Modifier.height(16.dp))
             Text("HARDWARE", color = Color.Gray, fontSize = 11.sp, fontWeight = FontWeight.Bold)
 
-            SettingToggle("Haptic Feedback", "Vibrate on object detection", Icons.Rounded.Vibration, false, accentBlue)
-            SettingToggle("Battery Optimization", "Lower FPS when battery < 20%", Icons.Rounded.BatteryFull, true, accentBlue)
+            SettingToggle("Haptic Feedback", "Vibrate on object detection", Icons.Rounded.Vibration,  accentBlue , isChecked = isHapticEnabled,
+                onToggle = { isChecked -> sharedSettingsViewModel.setHapticFeedback(isChecked) })
+            SettingToggle("Battery Optimization", "Lower FPS when battery < 20%", Icons.Rounded.BatteryFull, accentBlue , isChecked = isBatteryOptEnabled,
+                onToggle = { isChecked -> sharedSettingsViewModel.setBatteryOptimization(isChecked) })
         }
     }
 }
 
 @Composable
-fun SettingToggle(title: String, desc: String, icon: ImageVector, initialState: Boolean, accent: Color) {
-    var isChecked by remember { mutableStateOf(initialState) }
+fun SettingToggle(title: String, desc: String, icon: ImageVector, accent: Color , isChecked: Boolean,          // State passed DOWN from the screen
+                  onToggle: (Boolean) -> Unit// Event passed UP
+     ) {
 
     Surface(
         modifier = Modifier.fillMaxWidth(),
@@ -72,7 +84,7 @@ fun SettingToggle(title: String, desc: String, icon: ImageVector, initialState: 
 
             Switch(
                 checked = isChecked,
-                onCheckedChange = { isChecked = it },
+                onCheckedChange = onToggle,
                 colors = SwitchDefaults.colors(
                     checkedThumbColor = Color.White,
                     checkedTrackColor = accent,

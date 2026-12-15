@@ -1,0 +1,562 @@
+{
+  "products": [
+    {
+      "name": "Hell",
+      "category": "drink",
+      "serving_size": "250ml",
+      "ingredients": [
+        "carbonated water",
+        "sugar",
+        "caffeine",
+        "taurine",
+        "citric acid",
+        "flavoring agents",
+        "preservatives (INS 211)",
+        "vitamins (B3, B5, B6, B12)"
+      ],
+      "allergens": [
+        "may contain traces of gluten",
+        "not suitable for caffeine-sensitive individuals"
+      ],
+      "composition_percent_estimate": {
+        "water": "85%",
+        "sugar": "10%",
+        "caffeine": "0.03%",
+        "taurine": "0.4%",
+        "additives_flavor": "4.5%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "contains_caffeine": true,
+        "high_sugar": true,
+        "processing_level": "high"
+      },
+      "nutrition": {
+        "energy_kcal": 110,
+        "sugar_g": 26,
+        "caffeine_mg": 80,
+        "carbohydrates_g": 27,
+        "fat_g": 0,
+        "protein_g": 0,
+        "sodium_mg": 100
+      }
+    },
+    {
+      "name": "Thums Up",
+      "category": "drink",
+      "serving_size": "300ml",
+      "ingredients": [
+        "carbonated water",
+        "sugar",
+        "caramel color",
+        "caffeine",
+        "phosphoric acid",
+        "natural flavors"
+      ],
+      "allergens": [
+        "may contain caffeine sensitivity issues"
+      ],
+      "composition_percent_estimate": {
+        "water": "88%",
+        "sugar": "10%",
+        "caffeine": "0.01%",
+        "additives": "2%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "contains_caffeine": true,
+        "high_sugar": true,
+        "processing_level": "high"
+      },
+      "nutrition": {
+        "energy_kcal": 135,
+        "sugar_g": 33,
+        "caffeine_mg": 30,
+        "carbohydrates_g": 33,
+        "fat_g": 0,
+        "protein_g": 0,
+        "sodium_mg": 15
+      }
+    },
+    {
+      "name": "Fanta",
+      "category": "drink",
+      "serving_size": "300ml",
+      "ingredients": [
+        "carbonated water",
+        "sugar",
+        "citric acid",
+        "natural and artificial flavors",
+        "color (INS 110)",
+        "preservatives"
+      ],
+      "allergens": [
+        "may contain artificial colors causing sensitivity"
+      ],
+      "composition_percent_estimate": {
+        "water": "89%",
+        "sugar": "10%",
+        "additives": "1%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "contains_caffeine": false,
+        "high_sugar": true,
+        "processing_level": "high"
+      },
+      "nutrition": {
+        "energy_kcal": 120,
+        "sugar_g": 30,
+        "caffeine_mg": 0,
+        "carbohydrates_g": 30,
+        "fat_g": 0,
+        "protein_g": 0,
+        "sodium_mg": 10
+      }
+    },
+    {
+      "name": "red bull",
+      "category": "drink",
+      "serving_size": "250ml",
+      "ingredients": [
+        "carbonated water",
+        "sugar",
+        "caffeine",
+        "taurine",
+        "glucuronolactone",
+        "vitamins (B-group)",
+        "acidulants",
+        "flavoring agents"
+      ],
+      "allergens": [
+        "not suitable for caffeine-sensitive individuals",
+        "not recommended for children or pregnant women"
+      ],
+      "composition_percent_estimate": {
+        "water": "85%",
+        "sugar": "11%",
+        "caffeine": "0.03%",
+        "taurine": "0.4%",
+        "additives": "3.5%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "contains_caffeine": true,
+        "high_sugar": true,
+        "processing_level": "high"
+      },
+      "nutrition": {
+        "energy_kcal": 110,
+        "sugar_g": 27,
+        "caffeine_mg": 80,
+        "carbohydrates_g": 28,
+        "fat_g": 0,
+        "protein_g": 0,
+        "sodium_mg": 105
+      }
+    },
+    {
+      "name": "Boba Lychee",
+      "category": "drink",
+      "serving_size": "320ml",
+      "ingredients": [
+        "water",
+        "sugar",
+        "lychee flavor",
+        "popping boba (seaweed extract)",
+        "citric acid",
+        "preservatives"
+      ],
+      "allergens": [
+        "may contain artificial flavor sensitivity"
+      ],
+      "composition_percent_estimate": {
+        "water": "80%",
+        "sugar": "12%",
+        "boba": "5%",
+        "additives": "3%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "contains_caffeine": false,
+        "high_sugar": true,
+        "processing_level": "medium"
+      },
+      "nutrition": {
+        "energy_kcal": 150,
+        "sugar_g": 35,
+        "caffeine_mg": 0,
+        "carbohydrates_g": 36,
+        "fat_g": 0,
+        "protein_g": 0,
+        "sodium_mg": 20
+      }
+    },
+    {
+      "name": "Moi Soi Popping Boba Mango",
+      "category": "drink",
+      "serving_size": "320ml",
+      "ingredients": [
+        "water",
+        "sugar",
+        "mango flavor",
+        "popping boba (seaweed extract)",
+        "citric acid",
+        "preservatives"
+      ],
+      "allergens": [
+        "may contain artificial flavor sensitivity"
+      ],
+      "composition_percent_estimate": {
+        "water": "80%",
+        "sugar": "13%",
+        "boba": "5%",
+        "additives": "2%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "contains_caffeine": false,
+        "high_sugar": true,
+        "processing_level": "medium"
+      },
+      "nutrition": {
+        "energy_kcal": 155,
+        "sugar_g": 36,
+        "caffeine_mg": 0,
+        "carbohydrates_g": 37,
+        "fat_g": 0,
+        "protein_g": 0,
+        "sodium_mg": 20
+      }
+    },
+    {
+      "name": "Balaji Crunchex",
+      "category": "snack",
+      "serving_size": "100g",
+      "ingredients": [
+        "potato flakes",
+        "refined palm oil",
+        "corn starch",
+        "salt",
+        "sugar",
+        "spices",
+        "flavor enhancer (INS 621)",
+        "onion powder",
+        "garlic powder"
+      ],
+      "allergens": [
+        "may contain gluten",
+        "may contain milk",
+        "processed in facility with peanuts"
+      ],
+      "composition_percent_estimate": {
+        "potato_flakes": "45%",
+        "oil": "32%",
+        "starch": "12%",
+        "spices_flavor": "6%",
+        "salt_sugar": "5%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "is_gluten_free": false,
+        "processing_level": "high"
+      },
+      "nutrition": {
+        "energy_kcal": 540,
+        "carbohydrates_g": 55,
+        "sugars_g": 3,
+        "protein_g": 6,
+        "fat_g": 34,
+        "saturated_fat_g": 15,
+        "fiber_g": 3,
+        "sodium_mg": 650
+      }
+    },
+    {
+      "name": "Balaji Cream & Onion",
+      "category": "snack",
+      "serving_size": "100g",
+      "ingredients": [
+        "potato",
+        "vegetable oil",
+        "milk solids",
+        "onion powder",
+        "salt",
+        "flavor enhancers",
+        "spices"
+      ],
+      "allergens": [
+        "contains milk",
+        "may contain gluten",
+        "processed with peanuts"
+      ],
+      "composition_percent_estimate": {
+        "potato": "50%",
+        "oil": "30%",
+        "milk_solids": "5%",
+        "spices_flavor": "10%",
+        "salt": "5%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": false,
+        "is_gluten_free": false,
+        "processing_level": "high"
+      },
+      "nutrition": {
+        "energy_kcal": 530,
+        "carbohydrates_g": 54,
+        "sugars_g": 4,
+        "protein_g": 6,
+        "fat_g": 33,
+        "saturated_fat_g": 14,
+        "fiber_g": 3,
+        "sodium_mg": 700
+      }
+    },
+    {
+      "name": "Balaji Masala Masti",
+      "category": "snack",
+      "serving_size": "100g",
+      "ingredients": [
+        "potato",
+        "vegetable oil",
+        "salt",
+        "chili powder",
+        "turmeric",
+        "spices",
+        "flavor enhancers"
+      ],
+      "allergens": [
+        "may contain gluten",
+        "may contain milk",
+        "processed with peanuts"
+      ],
+      "composition_percent_estimate": {
+        "potato": "52%",
+        "oil": "30%",
+        "spices": "12%",
+        "salt": "6%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "is_gluten_free": false,
+        "processing_level": "high"
+      },
+      "nutrition": {
+        "energy_kcal": 535,
+        "carbohydrates_g": 55,
+        "sugars_g": 3,
+        "protein_g": 6,
+        "fat_g": 34,
+        "saturated_fat_g": 14,
+        "fiber_g": 3,
+        "sodium_mg": 720
+      }
+    },
+    {
+      "name": "Balaji Ratlami Sev",
+      "category": "snack",
+      "serving_size": "100g",
+      "ingredients": [
+        "gram flour (besan)",
+        "vegetable oil",
+        "salt",
+        "black pepper",
+        "clove",
+        "chili powder",
+        "hing"
+      ],
+      "allergens": [
+        "contains legumes",
+        "may contain gluten",
+        "processed with nuts"
+      ],
+      "composition_percent_estimate": {
+        "besan": "55%",
+        "oil": "32%",
+        "spices": "8%",
+        "salt": "5%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "is_gluten_free": true,
+        "processing_level": "medium"
+      },
+      "nutrition": {
+        "energy_kcal": 560,
+        "carbohydrates_g": 45,
+        "sugars_g": 2,
+        "protein_g": 12,
+        "fat_g": 38,
+        "saturated_fat_g": 16,
+        "fiber_g": 5,
+        "sodium_mg": 800
+      }
+    },
+    {
+      "name": "Balaji Aloo Sev",
+      "category": "snack",
+      "serving_size": "100g",
+      "ingredients": [
+        "gram flour",
+        "potato starch",
+        "vegetable oil",
+        "salt",
+        "spices"
+      ],
+      "allergens": [
+        "contains legumes",
+        "may contain gluten",
+        "processed with peanuts"
+      ],
+      "composition_percent_estimate": {
+        "besan": "40%",
+        "potato_starch": "20%",
+        "oil": "30%",
+        "spices": "5%",
+        "salt": "5%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "is_gluten_free": false,
+        "processing_level": "medium"
+      },
+      "nutrition": {
+        "energy_kcal": 550,
+        "carbohydrates_g": 50,
+        "sugars_g": 2,
+        "protein_g": 10,
+        "fat_g": 36,
+        "saturated_fat_g": 15,
+        "fiber_g": 4,
+        "sodium_mg": 780
+      }
+    },
+    {
+      "name": "Balaji Mung Dal",
+      "category": "snack",
+      "serving_size": "100g",
+      "ingredients": [
+        "moong dal",
+        "vegetable oil",
+        "salt"
+      ],
+      "allergens": [
+        "contains legumes",
+        "may contain peanuts",
+        "may contain gluten"
+      ],
+      "composition_percent_estimate": {
+        "moong_dal": "65%",
+        "oil": "30%",
+        "salt": "5%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "is_gluten_free": true,
+        "processing_level": "low"
+      },
+      "nutrition": {
+        "energy_kcal": 520,
+        "carbohydrates_g": 40,
+        "sugars_g": 2,
+        "protein_g": 18,
+        "fat_g": 30,
+        "saturated_fat_g": 10,
+        "fiber_g": 8,
+        "sodium_mg": 600
+      }
+    },
+    {
+      "name": "Balaji Chana Jor Garam",
+      "category": "snack",
+      "serving_size": "100g",
+      "ingredients": [
+        "black gram",
+        "salt",
+        "spices",
+        "lemon powder"
+      ],
+      "allergens": [
+        "contains legumes",
+        "may contain peanuts",
+        "may contain gluten"
+      ],
+      "composition_percent_estimate": {
+        "chana": "75%",
+        "spices": "15%",
+        "salt": "10%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "is_gluten_free": true,
+        "processing_level": "low"
+      },
+      "nutrition": {
+        "energy_kcal": 450,
+        "carbohydrates_g": 60,
+        "sugars_g": 3,
+        "protein_g": 20,
+        "fat_g": 15,
+        "saturated_fat_g": 3,
+        "fiber_g": 10,
+        "sodium_mg": 500
+      }
+    },
+    {
+      "name": "Balaji Tikha Mitha Mix",
+      "category": "snack",
+      "serving_size": "100g",
+      "ingredients": [
+        "flattened rice",
+        "peanuts",
+        "gram flour sev",
+        "sugar",
+        "salt",
+        "spices",
+        "vegetable oil"
+      ],
+      "allergens": [
+        "contains peanuts",
+        "contains gluten",
+        "contains legumes"
+      ],
+      "composition_percent_estimate": {
+        "poha": "30%",
+        "peanuts": "20%",
+        "sev": "25%",
+        "oil": "15%",
+        "sugar_spices": "10%"
+      },
+      "health_tags": {
+        "is_vegetarian": true,
+        "is_vegan": true,
+        "is_gluten_free": false,
+        "processing_level": "high"
+      },
+      "nutrition": {
+        "energy_kcal": 530,
+        "carbohydrates_g": 52,
+        "sugars_g": 8,
+        "protein_g": 9,
+        "fat_g": 32,
+        "saturated_fat_g": 12,
+        "fiber_g": 5,
+        "sodium_mg": 750
+      }
+    }
+  ]
+}

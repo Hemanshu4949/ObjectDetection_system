@@ -37,6 +37,9 @@ android {
     buildFeatures {
         compose = true
     }
+    androidResources {
+        noCompress("tflite")
+    }
 }
 
 dependencies {
@@ -50,6 +53,7 @@ dependencies {
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
     implementation(libs.androidx.navigation.compose)
+    implementation(libs.firebase.crashlytics.buildtools)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
@@ -62,4 +66,28 @@ dependencies {
     implementation(libs.androidx.camera.core)
     implementation(libs.androidx.camera.camera2)
     implementation(libs.androidx.camera.lifecycle)
+    // ==========================================
+    // 1. NEURAL ENGINE (TensorFlow Lite)
+    // Powers the offline YOLOv8 bounding box math
+    // ==========================================
+    implementation("org.tensorflow:tensorflow-lite:2.16.1")
+    implementation("org.tensorflow:tensorflow-lite-support:0.4.4")
+
+    // (Optional but recommended) Allows TFLite to use the phone's GPU for even faster FPS
+    implementation("org.tensorflow:tensorflow-lite-gpu:2.16.1")
+
+    // ==========================================
+    // 3. CLOUD UPLINK (Retrofit & OkHttp)
+    // Packages the JPEG and sends it to your Python FastAPI server
+    // ==========================================
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    // Translates the JSON response from Python back into Kotlin Data Classes
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+    // The core HTTP engine
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    // (Crucial for debugging) Prints your network requests to the Android Studio Logcat
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+
+    // setting storeing using datastore
+    implementation("androidx.datastore:datastore-preferences:1.0.0")
 }
